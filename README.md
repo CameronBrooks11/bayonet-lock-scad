@@ -222,6 +222,10 @@ two projects that use this library:
 Releases from 0.11.0 on are tagged: pin a tag, such as `v0.12.0`, rather than a commit. See
 [CHANGELOG.md](CHANGELOG.md).
 
-## License & Attribution
+## License
 
-Originally developed by [xavierasx](https://www.thingiverse.com/xavierasx), this is a rewritten version of [bayonet Lock Connector library V2.1](https://www.thingiverse.com/thing:6536797) which is originally licensed under **CC BY**.
+MIT: [LICENSE](LICENSE).
+
+Inspired by xavierasx's
+[Bayonet Lock Connector library V2.1](https://www.thingiverse.com/thing:6536797) on Thingiverse.
+This library is an independent implementation and shares no code with it.
