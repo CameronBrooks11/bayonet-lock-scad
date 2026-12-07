@@ -43,7 +43,8 @@ jobs:
           openscad --version
 
       # topiary formats the .scad sources, and its version decides its output, so it
-      # is pinned by digest. Bump it with workstation-configs' apps/topiary.
+      # is pinned by digest. Bump the version and its digest together, and keep the
+      # local topiary on the same version, or `just fmt` output fails this check.
       - name: Install topiary
         run: |
           name=topiary-cli-x86_64-unknown-linux-gnu
