@@ -17,6 +17,7 @@ instead of a commit. Earlier versions are not tagged.
 - Each example's first comment line now says what it shows, without the `Example:` prefix.
 - The `.scad` sources are formatted with topiary 0.8.0 at a 4-space indent; `just check` checks it.
 - The tests fail a render that prints a `WARNING` or `ERROR` line, since a failed assert leaves the exit status at 0.
+- The README says the library is inspired by xavierasx's Thingiverse bayonet library, an independent implementation that shares no code with it, rather than a rewrite of it.
 
 ### Added
 
